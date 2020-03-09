@@ -1,1 +1,6 @@
-Welcome to the CPACS wiki!
+## How to work with CPACS
+### Helpful tools
+- Notepad++
+- XSDDiagram
+- Eclipse
+
