@@ -6,6 +6,6 @@
 
 ### Helpful tools
 - [Notepad++](https://notepad-plus-plus.org/downloads)
-- [XSDDiagram](https://github.com/MarAlder/CPACS/wiki/CPACS-Schema-visualization-with-XSDDiagram)
-- Eclipse
+- [XSDDiagram](https://github.com/MarAlder/CPACS/wiki/CPACS-Schema-visualization-with-XSDDiagram) ([GitHub](https://github.com/dgis/xsddiagram))
+- [Eclipse](https://www.eclipse.org/downloads)
 
